@@ -9,7 +9,8 @@ I guess you probably know how to code so, first make a reference to SharpMC.exe 
 The most basic plugin you are able to make using this api is the following.
 It does nothing, but initalize.
 
-`   [Plugin]
+``` C#   
+    [Plugin]
     public class MyFirstPlugin : IPlugin
     {
 		public void OnEnable(PluginContext context)
@@ -20,7 +21,7 @@ It does nothing, but initalize.
 		{
 		}
     }
-`
+``` 
 
 # CommandHandlers
 SharpMC's API provides support for adding custom command handlers.
@@ -28,13 +29,13 @@ This allows you to add your own custom command.
 
 The code below wil listen for the command '/HelloWorld' and will respond by telling the client that send it 'Hi!'
 
-`
+``` C#
 		[Command]
 		public void HelloWorld(Player player)
 		{
 			player.SendChat("Hi!");
 		}
-`
+``` 
 Isn't that easy?!
 So one of the cool things of this command handler implementation is that it automatically detects what parameters it should send! We can detect the following parameters right now:
 
@@ -53,11 +54,11 @@ Also, if you do not want your method name to be your command you can change the 
 We also provide a `[OnPlayerJoin]` attribute.
 This attribute allows you to listen for players joining the server.
 Example code:
-`
+``` C#
 		[OnPlayerJoin]
 		public void PlayerJoined(Player player)
 		{
 			
 		}
-`
+``` 
 
