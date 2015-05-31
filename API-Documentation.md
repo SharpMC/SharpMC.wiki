@@ -45,6 +45,7 @@ So one of the cool things of this command handler implementation is that it auto
 4. bool
 5. float
 6. double
+7. Player
 
 Cool right?
 Do note, if you are using parameters that the first argument of your method HAS to be a 'Player'.
