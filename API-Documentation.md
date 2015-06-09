@@ -5,7 +5,7 @@ I will try and explain them to you.
 
 # My First Plugin
 So, you wanna write your first plugin? Let's start with something as basic as it can be.
-I guess you probably know how to code so, first make a reference to SharpMC.exe so your plugin knows all of the functions it can use.
+I guess you probably know how to code so, first make a reference to SharpMC.Core.dll so your plugin knows all of the functions it can use.
 The most basic plugin you are able to make using this api is the following.
 It does nothing, but initalize.
 
