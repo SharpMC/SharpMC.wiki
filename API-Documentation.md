@@ -49,8 +49,8 @@ So one of the cool things of this command handler implementation is that it auto
 8. string[] *
 
 Cool right?
-Do note, if you are using parameters that the first argument of your method HAS to be a 'Player'.
-Also, if you do not want your method name to be your command you can change the `[Command]` attribute to for example: `[Command(Command = "helloworld")]`.
+Do note, if you are using parameters that the first argument of your method HAS to be a 'Player'.  
+Also, if you do not want your method name to be your command you can change the `[Command]` attribute to for example: `[Command(Command = "helloworld")]`.  
 *If you are using a string[] you cannot specify any other after that.
 
 # On Player Join Attribute
